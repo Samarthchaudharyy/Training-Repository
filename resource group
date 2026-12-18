@@ -1,0 +1,4 @@
+az group create \
+  --name rg-devops-demo \
+  --location centralindia \
+  --tags Environment=Development Owner=Samarth
